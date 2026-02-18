@@ -1,0 +1,18 @@
+# Temp files created by Claude Code agents
+tmpclaude*
+tmp/
+temp/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Environment files (each subproject has its own .gitignore for node_modules etc.)
+.env.local
